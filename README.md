@@ -1,5 +1,5 @@
 
-# Backend – Your Project Name
+# Backend – Store Ratings App
 
 This is the **backend** of the project, built with **Node.js**, **Express**, and **PostgreSQL** (using Prisma ORM). It provides APIs for managing users, stores, ratings, and authentication for admins, normal users, and store owners.
 
